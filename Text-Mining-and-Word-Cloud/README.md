@@ -29,6 +29,19 @@ The input CSV must contain these columns:
 | `business_categories` | Business category information used to identify coffee-related businesses |
 | `text` | Customer review text used for text mining |
 
+
+## Dataset
+
+The dataset used in this project contains business information and customer reviews. Due to its large file size, it is hosted on Google Drive.
+
+**Download Dataset:** [Yelp Training Dataset](https://drive.google.com/file/d/1tGL84IGUI8PJ9rXsJHcaNX9ynH7JPmuM/view?usp=sharing)
+
+### Instructions
+1. Download the dataset using the link above.
+2. Create a `data` folder inside `Text-Mining-and-Word-Cloud`.
+3. Place `yelp_training_set_flattened.csv` inside the `data` folder.
+4. Run the R script.
+
 ## Workflow
 
 1. Import and explore the CSV dataset.

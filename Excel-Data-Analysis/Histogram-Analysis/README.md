@@ -62,9 +62,6 @@ The following histogram represents the frequency distribution of customer waitin
 
 ---
 
-## Histogram Visualization
-
-![Customer Waiting Time Histogram](./output/histogram_analysis.png)
 
 Part of the [Applied Data Analytics](../../../) repository.
 

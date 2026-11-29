@@ -33,12 +33,15 @@ The script calculates:
 - Variance
 - Standard deviation
 
-### 2. Data Visualization
-Two plots are generated:
-- Histogram of resting heart rates
-- Boxplot of resting heart rates
+### 2.Visualizations
 
-The plots are displayed in the R plotting window and saved as PNG files in the `output/` directory.
+a)Histogram of Resting Heart Rates
+
+![Histogram of Resting Heart Rates](output/heart-rate-histogram.png)
+
+b)Boxplot of Resting Heart Rates
+
+![Boxplot of Resting Heart Rates](output/heart-rate-boxplot.png)
 
 ### 3. Outlier Detection
 Potential outliers are identified using the Interquartile Range (IQR) method:

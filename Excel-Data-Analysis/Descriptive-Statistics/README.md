@@ -42,11 +42,11 @@ The following statistical measures were calculated using Excel's Data Analysis T
 
 ### Sample 1 – Descriptive Statistics
 
-![Sample 1 Descriptive Statistics](./output/descriptive-statistics-1.png)
+![Sample 1 Descriptive Statistics](./output/sample-statistics.png)
 
 ### Sample 2 – Descriptive Statistics
 
-![Sample 2 Descriptive Statistics](./output/descriptive-statistics-2.png)
+![Sample 2 Descriptive Statistics](./output/comparison-results.png)
 
 ## Observations
 
